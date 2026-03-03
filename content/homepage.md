@@ -82,3 +82,9 @@ While the `tags[]` field under projects is meant for arbitrary lowercase-alphanu
 - [rdmp.org/dmbcs/mcron/funding.json](https://rdmp.org/dmbcs/mcron/funding.json) ([Render](https://dir.floss.fund/view/@rdmp.org/dmbcs/mcron))
 - [github.com/dlemstra/dlemstra/blob/main/funding.json](https://github.com/dlemstra/dlemstra/blob/main/funding.json) ([Render](https://dir.floss.fund/view/@github.com/dlemstra))
 - [github.com/GuillaumeGomez/sysinfo/blob/master/funding.json](https://github.com/GuillaumeGomez/sysinfo/blob/master/funding.json) ([Render](https://github.com/GuillaumeGomez/sysinfo/blob/master/funding.json))
+
+-----------
+
+## Libraries
+
+- [funding-json-py](https://pypi.org/project/funding-json/)
